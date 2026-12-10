@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://ahmednaveed.vercel.app/"><img src="https://img.shields.io/badge/Live_site-0A6CD0?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
+  <a href="https://ahmednaveed.vercel.app/"><img src="https://img.shields.io/badge/Live_site-0A6CD0?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
   <a href="https://www.linkedin.com/in/ahmed-naveed-dev/"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:ahmedmalik2644475@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
