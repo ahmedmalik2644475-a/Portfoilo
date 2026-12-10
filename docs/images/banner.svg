@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Ahmed Naveed, web developer in Karachi</title>
+  <desc id="d">A terminal window that reads: I build websites and web apps that ship.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <radialGradient id="b"><stop stop-color="#0A6CD0" stop-opacity=".45"/><stop offset="1" stop-color="#0A6CD0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="p"><stop stop-color="#7C3AED" stop-opacity=".45"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+    <clipPath id="c"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }
+    .caret { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .caret { animation: none; } }
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="340" fill="#0F1620"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <ellipse cx="180" cy="340" rx="420" ry="260" fill="url(#b)"/>
+    <ellipse cx="1060" cy="40" rx="420" ry="260" fill="url(#p)"/>
+    <rect width="1200" height="48" fill="#1B2430"/>
+    <g fill="#3A4656"><circle cx="32" cy="24" r="7"/><circle cx="56" cy="24" r="7"/><circle cx="80" cy="24" r="7"/></g>
+    <text x="1168" y="30" fill="#8A97A8" font-size="16" text-anchor="end">ahmedmalik.vercel.app</text>
+    <text x="60" y="112" font-size="22"><tspan fill="#4ADE80">~$</tspan><tspan fill="#C4B5FD" dx="12">whoami</tspan></text>
+    <text x="60" y="184" font-size="60" font-weight="800" fill="#F1F5F9">Ahmed Naveed</text>
+    <text x="60" y="238" font-size="30" font-weight="700" fill="url(#g)">I build websites and web apps that ship.</text>
+    <rect class="caret" x="60" y="264" width="15" height="28" fill="#A78BFA"/>
+    <text x="92" y="286" font-size="19" fill="#94A3B8">Web developer · Karachi, Pakistan</text>
+  </g>
+</svg>
