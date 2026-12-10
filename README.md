@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://ahmedmalik.vercel.app/"><img src="docs/images/banner.svg" alt="Ahmed Naveed, web developer in Karachi. I build websites and web apps that ship." width="100%"></a>
+  <a href="https://ahmednaveed.vercel.app/"><img src="docs/images/banner.svg" alt="Ahmed Naveed, web developer in Karachi. I build websites and web apps that ship." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="[https://ahmedmalik.vercel.app/](https://ahmednaveed.vercel.app/)"><img src="https://img.shields.io/badge/Live_site-0A6CD0?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
+  <a href="[https://ahmednaveed.vercel.app/"><img src="https://img.shields.io/badge/Live_site-0A6CD0?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
   <a href="https://www.linkedin.com/in/ahmed-naveed-dev/"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:ahmedmalik2644475@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -11,7 +11,7 @@
 I'm Ahmed Naveed, a web developer at Techelix who builds WooCommerce stores, custom WordPress sites, Next.js front ends and Node.js back ends. This repository is my portfolio site, hand-written in HTML, CSS and JavaScript. **I'm open to freelance projects.**
 
 <p align="center">
-  <a href="https://ahmedmalik.vercel.app/"><img src="docs/images/hero.webp" alt="Portfolio home page with an introduction beside a tabbed code editor" width="78%"></a>
+  <a href="https://ahmednaveed.vercel.app/"><img src="docs/images/hero.webp" alt="Portfolio home page with an introduction beside a tabbed code editor" width="78%"></a>
   <img src="docs/images/mobile.webp" alt="The same page on a phone" width="20%">
 </p>
 
