@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmed Naveed | Web Developer in Karachi</title>
+  <meta name="claude:search" content="A one-page developer portfolio styled like a code editor and terminal, with restrained blue and purple accents: monospace headings, shell-prompt section labels, a tabbed code panel, client projects shown as detailed mini website mockups, GitHub-style repository rows, a JSON-style tech stack, work history and a dark contact section. Similar to a personal developer site or resume page." />
+  <meta name="description" content="Ahmed Naveed is a web developer in Karachi who builds websites and web apps with JavaScript, Node.js, Next.js, WordPress and WooCommerce." />
+  <meta name="theme-color" content="#F4F5F7" />
+  <meta property="og:title" content="Ahmed Naveed | Web Developer" />
+  <meta property="og:description" content="Websites and web apps: JavaScript, Node.js, Next.js, WordPress and WooCommerce." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ahmedmalik.vercel.app/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141A23'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-weight='700' font-size='14' fill='%23fff' text-anchor='middle'%3EAN%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a href="#top" class="wordmark" aria-label="Ahmed Naveed, back to top"><span class="wm-b">&lt;</span>AhmedNaveed<span class="wm-b"> /&gt;</span></a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#work">./work</a>
+        <a href="#code">./code</a>
+        <a href="#stack">./stack</a>
+        <a href="#experience">./experience</a>
+        <a href="#contact">./contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="assets/Ahmed-Naveed-CV.pdf" download>Download CV</a>
+        <a class="btn btn-solid" href="#contact">Hire me</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="pulse" aria-hidden="true"></span>Open to freelance projects</p>
+          <p class="hello"><span class="prompt">~$</span> whoami</p>
+          <h1>I build websites and web apps <span class="grad">that ship.</span><span class="caret" aria-hidden="true"></span></h1>
+          <p class="lede">Web developer based in Karachi. I build fast, responsive websites and web apps, from WooCommerce stores and custom WordPress themes to Next.js front ends and Node.js back ends. I write clean, maintainable code and take projects from the first commit to a live deploy. Currently shipping client work at Techelix.</p>
+          <div class="hero-cta">
+            <a class="btn btn-solid btn-lg" href="#work">See my work</a>
+            <a class="btn btn-ghost btn-lg" href="mailto:ahmedmalik2644475@gmail.com">ahmedmalik2644475@gmail.com</a>
+          </div>
+          <dl class="facts">
+            <div><dt>Writing code since</dt><dd>2024</dd></div>
+            <div><dt>Currently at</dt><dd>Techelix</dd></div>
+            <div><dt>Based in</dt><dd>Karachi, PK</dd></div>
+          </dl>
+        </div>
+
+        <!-- Code editor: three real kinds of work -->
+        <figure class="editor" aria-label="Code samples from the kind of work I do">
+          <div class="ed-top">
+            <div class="ed-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="ed-tabs" role="tablist" aria-label="Code samples">
+              <button role="tab" id="t-node" aria-controls="p-node" aria-selected="true">routes/users.js</button>
+              <button role="tab" id="t-wp" aria-controls="p-wp" aria-selected="false" tabindex="-1">functions.php</button>
+              <button role="tab" id="t-sh" aria-controls="p-sh" aria-selected="false" tabindex="-1">terminal</button>
+            </div>
+          </div>
+<pre class="ed-pane" role="tabpanel" id="p-node" aria-labelledby="t-node"><code><span class="ln"></span><span class="k">const</span> router = express.<span class="f">Router</span>();
+<span class="ln"></span>
+<span class="ln"></span><span class="c">// List users, newest first</span>
+<span class="ln"></span>router.<span class="f">get</span>(<span class="s">"/"</span>, <span class="k">async</span> (req, res) =&gt; {
+<span class="ln"></span>  <span class="k">const</span> users = <span class="k">await</span> User.<span class="f">find</span>().<span class="f">sort</span>({ createdAt: <span class="n">-1</span> });
+<span class="ln"></span>  res.<span class="f">render</span>(<span class="s">"users"</span>, { users });
+<span class="ln"></span>});
+<span class="ln"></span>
+<span class="ln"></span>router.<span class="f">post</span>(<span class="s">"/:id/delete"</span>, <span class="k">async</span> (req, res) =&gt; {
+<span class="ln"></span>  <span class="k">await</span> User.<span class="f">findByIdAndDelete</span>(req.params.id);
+<span class="ln"></span>  res.<span class="f">redirect</span>(<span class="s">"/"</span>);
+<span class="ln"></span>});</code></pre>
+<pre class="ed-pane" role="tabpanel" id="p-wp" aria-labelledby="t-wp" hidden><code><span class="ln"></span><span class="c">// Free shipping notice in the WooCommerce cart</span>
+<span class="ln"></span><span class="f">add_action</span>( <span class="s">'woocommerce_before_cart'</span>, <span class="k">function</span> () {
+<span class="ln"></span>  <span class="v">$min</span>  = <span class="n">5000</span>;
+<span class="ln"></span>  <span class="v">$left</span> = <span class="v">$min</span> - <span class="f">WC</span>()-&gt;cart-&gt;<span class="f">get_subtotal</span>();
+<span class="ln"></span>
+<span class="ln"></span>  <span class="k">if</span> ( <span class="v">$left</span> &gt; <span class="n">0</span> ) {
+<span class="ln"></span>    <span class="f">wc_print_notice</span>( <span class="f">sprintf</span>(
+<span class="ln"></span>      <span class="s">'Add %s more for free shipping.'</span>,
+<span class="ln"></span>      <span class="f">wc_price</span>( <span class="v">$left</span> )
+<span class="ln"></span>    ), <span class="s">'notice'</span> );
+<span class="ln"></span>  }
+<span class="ln"></span>} );</code></pre>
+<pre class="ed-pane term" role="tabpanel" id="p-sh" aria-labelledby="t-sh" hidden><code><span class="p">$</span> git commit -m <span class="s">"feat: product filters"</span>
+[main 4e1c9a2] feat: product filters
+<span class="p">$</span> git push origin main
+<span class="p">$</span> npm run build
+<span class="ok">✓</span> Compiled successfully
+<span class="ok">✓</span> Generating static pages (12/12)
+<span class="p">$</span> npx lighthouse https://client-site.com --quiet
+  Performance    <span class="ok">97</span>
+  Accessibility  <span class="ok">100</span>
+  SEO            <span class="ok">100</span>
+<span class="ok">✓</span> Deployed to production</code></pre>
+          <figcaption>Samples of the code I write: Node and Express, WordPress and WooCommerce, then build and deploy.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="cmd"><span class="prompt">~$</span> ls ./work</p>
+          <h2>Selected work</h2>
+          <p>Live client sites and a platform I helped build. Each one lists the stack and what I did on it.</p>
+        </header>
+
+        <article class="case acc-green">
+          <a class="case-shot shot-alma" href="https://almaphil.de/" target="_blank" rel="noopener" aria-label="Open almaphil.de in a new tab">
+            <!-- Replace with a real screenshot: <img src="assets/almaphil.webp" alt="ALMA PHIL homepage" loading="lazy" width="1200" height="800"> -->
+            <div class="browser"><i></i><i></i><i></i><span>almaphil.de</span></div>
+            <div class="shot-body mk">
+              <div class="mk-nav"><b class="mk-logo"></b><span>Produkt</span><span>Pflegekasse</span><span>Beratung</span><em class="mk-cart">Warenkorb 1</em></div>
+              <div class="mk-split">
+                <div>
+                  <div class="sb-title">Emergency watch, covered by care insurance</div>
+                  <ul class="mk-ticks"><li>Fall detection</li><li>GPS location</li><li>24/7 emergency call</li></ul>
+                  <div class="sb-row"><span class="sb-pill">Try free for 14 days</span><span class="sb-ghost">Shop</span></div>
+                </div>
+                <div class="mk-product">
+                  <div class="watch" aria-hidden="true"><i></i></div>
+                  <p class="mk-pname">ADELE watch</p>
+                  <p class="mk-price">14-day trial <small>care insurance can cover it</small></p>
+                  <span class="mk-add">Add to cart</span>
+                </div>
+              </div>
+            </div>
+          </a>
+          <div class="case-info">
+            <p class="case-meta">E-commerce store for a German care-tech company, built with Techelix</p>
+            <h3>ALMA PHIL: ADELE emergency watch</h3>
+            <p>A German-language store for a wrist-worn emergency watch that care insurance can pay for. Shoppers can buy the watch, book a free trial or a consultation, and get help with the insurance application.</p>
+            <ul class="did">
+              <li>Built responsive pages in Elementor from the design</li>
+              <li>Set up the WooCommerce shop, product pages and cart flow</li>
+              <li>Added popups and booking links, and tuned image weight for speed</li>
+            </ul>
+            <ul class="chips" aria-label="Stack"><li>WordPress</li><li>Elementor</li><li>WooCommerce</li><li>Google Site Kit</li></ul>
+            <a class="link" href="https://almaphil.de/" target="_blank" rel="noopener">Visit almaphil.de</a>
+          </div>
+        </article>
+
+        <article class="case acc-amber">
+          <a class="case-shot shot-astova" href="https://astovaleather.com/" target="_blank" rel="noopener" aria-label="Open astovaleather.com in a new tab">
+            <!-- Replace with a real screenshot: assets/astova.webp -->
+            <div class="browser"><i></i><i></i><i></i><span>astovaleather.com</span></div>
+            <div class="shot-body mk">
+              <div class="mk-nav mk-dk"><b class="mk-logo"></b><span>Wallets</span><span>Bags</span><span>Travel</span><em class="mk-cart">Founders</em></div>
+              <div class="sb-title">Leather goods, stitched by hand in Pakistan.</div>
+              <div class="mk-chapters"><span class="on">01 After hours</span><span>02 Stitched by hand</span><span>03 Built to travel</span></div>
+              <div class="mk-goods">
+                <div><i class="g-wallet"></i><p>Bifold wallet</p></div>
+                <div><i class="g-bag"></i><p>Messenger bag</p></div>
+                <div class="stamp"><p>Make it yours</p><em>A H M E D</em></div>
+              </div>
+            </div>
+          </a>
+          <div class="case-info">
+            <p class="case-meta">Pre-launch brand storefront, Pakistan</p>
+            <h3>Astova Leather</h3>
+            <p>A scroll-driven storefront for a handmade leather brand. The page tells the product story in chapters, lets visitors preview their name stamped on leather, and collects founding-member sign-ups before launch.</p>
+            <ul class="did">
+              <li>Built the chapter-by-chapter scroll story with responsive WebP stills</li>
+              <li>Built the live name-stamping preview (up to 20 letters)</li>
+              <li>Built the founder sign-up and WhatsApp flows, plus social share images</li>
+            </ul>
+            <ul class="chips" aria-label="Stack"><li>Next.js</li><li>React</li><li>WebP image pipeline</li><li>Open Graph</li></ul>
+            <a class="link" href="https://astovaleather.com/" target="_blank" rel="noopener">Visit astovaleather.com</a>
+          </div>
+        </article>
+
+        <article class="case acc-indigo">
+          <a class="case-shot shot-techelix" href="https://creative.techelix.co/" target="_blank" rel="noopener" aria-label="Open creative.techelix.co in a new tab">
+            <!-- Replace with a real screenshot: assets/techelix.webp -->
+            <div class="browser"><i></i><i></i><i></i><span>creative.techelix.co</span></div>
+            <div class="shot-body mk">
+              <div class="mk-nav"><b class="mk-logo"></b><span>Services</span><span>Process</span><span>Blog</span><em class="mk-cart">Book a call</em></div>
+              <div class="sb-title">A web design and development studio for sites that do their job</div>
+              <div class="mk-services">
+                <div><i>◆</i><b>UI/UX Design</b><span></span><span class="s"></span></div>
+                <div><i>{ }</i><b>Development</b><span></span><span class="s"></span></div>
+                <div><i>↗</i><b>SEO</b><span></span><span class="s"></span></div>
+              </div>
+              <div class="sb-steps"><span>1 Listen</span><span>2 Plan</span><span>3 Build</span><span>4 Launch</span></div>
+            </div>
+          </a>
+          <div class="case-info">
+            <p class="case-meta">Studio website for Techelix</p>
+            <h3>Creative Techelix</h3>
+            <p>The studio site for Techelix's design and development team. It covers UI/UX, development and SEO services, explains how a project runs, and includes client feedback, a blog and an FAQ.</p>
+            <ul class="did">
+              <li>Built and maintained page sections and the blog layout</li>
+              <li>Used Next.js image optimisation so large blog images load quickly</li>
+              <li>Handled SEO metadata and generated Open Graph images</li>
+            </ul>
+            <ul class="chips" aria-label="Stack"><li>Next.js</li><li>React</li><li>next/image</li><li>SEO</li></ul>
+            <a class="link" href="https://creative.techelix.co/" target="_blank" rel="noopener">Visit creative.techelix.co</a>
+          </div>
+        </article>
+
+        <article class="case acc-teal">
+          <div class="case-shot shot-aarambh" role="img" aria-label="Illustration of a tender search dashboard">
+            <div class="browser"><i></i><i></i><i></i><span>AarambhBid</span></div>
+            <div class="shot-body mk">
+              <div class="sb-search"><span>⌕</span> road construction <em>Sindh</em><em>Open</em></div>
+              <div class="mk-tenders">
+                <div class="th"><span>Tender</span><span>Value</span><span>Closes</span><span></span></div>
+                <div><span><b>Road resurfacing, District East</b><small>Public Works Dept.</small></span><span>PKR 48M</span><span>18 Dec</span><b class="st">Open</b></div>
+                <div><span><b>Drainage line upgrade, Korangi</b><small>Water and Sewerage</small></span><span>PKR 22M</span><span>21 Dec</span><b class="st">Open</b></div>
+                <div><span><b>Bridge maintenance, Hyderabad</b><small>Highways Dept.</small></span><span>PKR 65M</span><span>12 Dec</span><b class="st closing">Closing</b></div>
+              </div>
+              <p class="mk-foot">Sample data: 3 results shown</p>
+            </div>
+          </div>
+          <div class="case-info">
+            <p class="case-meta">Web platform, built with Aryika Software Solutions</p>
+            <h3>AarambhBid: tender discovery</h3>
+            <p>A platform that collects public tenders from many sources and helps businesses find the ones worth bidding on. I worked across the whole product: the interface, the backend, and the pipeline that brings in tender data.</p>
+            <ul class="did">
+              <li>Frontend: search, filters and tender detail views</li>
+              <li>Backend: APIs and data models for tenders and users</li>
+              <li>Data pipeline: collecting, cleaning and de-duplicating tender listings</li>
+            </ul>
+            <ul class="chips" aria-label="Stack"><li>Frontend</li><li>Backend API</li><li>Data pipeline</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CODE -->
+    <section class="section section-alt" id="code">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="cmd"><span class="prompt">~$</span> gh repo list ahmedmalik2644475-a</p>
+          <h2>Code on GitHub</h2>
+          <p>Smaller projects where I practise backend work: routing, data models and server-rendered views.</p>
+        </header>
+        <ul class="repos">
+          <li class="repo">
+            <div class="repo-main">
+              <h3><a href="https://github.com/ahmedmalik2644475-a/Task-Board" target="_blank" rel="noopener"><span class="repo-ic" aria-hidden="true"></span>Task-Board</a> <span class="pub">Public</span></h3>
+              <p>A task manager where each task is saved as a text file with Node's <code>fs</code> module. You can create, view, rename, edit and delete tasks, and every page is rendered on the server with EJS.</p>
+            </div>
+            <div class="repo-side"><span class="lang"><i class="d-js"></i>JavaScript</span><ul class="chips" aria-label="Stack"><li>Node.js</li><li>Express</li><li>EJS</li><li>fs</li></ul></div>
+          </li>
+          <li class="repo">
+            <div class="repo-main">
+              <h3><a href="https://github.com/ahmedmalik2644475-a/CRUD" target="_blank" rel="noopener"><span class="repo-ic" aria-hidden="true"></span>CRUD: User manager</a> <span class="pub">Public</span></h3>
+              <p>A user-management app backed by MongoDB. It covers create, list, edit and delete with a Mongoose schema, async route handlers and EJS views.</p>
+            </div>
+            <div class="repo-side"><span class="lang"><i class="d-ejs"></i>EJS</span><ul class="chips" aria-label="Stack"><li>Express</li><li>MongoDB</li><li>Mongoose</li><li>EJS</li></ul></div>
+          </li>
+          <li class="repo">
+            <div class="repo-main">
+              <h3><a href="https://github.com/ahmedmalik2644475-a/My-Portfolio" target="_blank" rel="noopener"><span class="repo-ic" aria-hidden="true"></span>My-Portfolio</a> <span class="pub">Public</span></h3>
+              <p>This website. It's hand-written HTML, CSS and JavaScript with no framework and no build step, and it's deployed on Vercel.</p>
+            </div>
+            <div class="repo-side"><span class="lang"><i class="d-html"></i>HTML</span><ul class="chips" aria-label="Stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul></div>
+          </li>
+        </ul>
+        <a class="link" href="https://github.com/ahmedmalik2644475-a" target="_blank" rel="noopener">All repositories on GitHub</a>
+      </div>
+    </section>
+
+    <!-- TOOLKIT -->
+    <section class="section" id="stack">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="cmd"><span class="prompt">~$</span> cat stack.json</p>
+          <h2>Stack</h2>
+          <p>The languages, frameworks and tools I work with, grouped by layer.</p>
+        </header>
+        <div class="kit">
+          <div class="k-blue">
+            <h3><span class="q">"</span>frontend<span class="q">"</span>: [</h3>
+            <ul><li>JavaScript (ES6+), HTML5, CSS3</li><li>Next.js and React</li><li>Responsive, accessible UI</li><li>Converting designs into components</li></ul>
+          </div>
+          <div class="k-purple">
+            <h3><span class="q">"</span>wordpress<span class="q">"</span>: [</h3>
+            <ul><li>PHP, hooks and filters</li><li>Custom themes and child themes</li><li>Plugin customisation</li><li>WooCommerce and Elementor</li></ul>
+          </div>
+          <div class="k-green">
+            <h3><span class="q">"</span>backend<span class="q">"</span>: [</h3>
+            <!-- <ul><li>Node.js and Express</li><li>REST routes and EJS views</li><li>MongoDB, Mongoose and Supabase</li><li>Flutter and Dart</li></ul> -->
+          </div>
+          <div class="k-orange">
+            <h3><span class="q">"</span>tooling<span class="q">"</span>: [</h3>
+            <ul><li>Git and GitHub</li><li>Vercel deploys and site migrations</li><li>Debugging and performance (Core Web Vitals)</li><li>Technical SEO</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-alt" id="experience">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="cmd"><span class="prompt">~$</span> git log --career</p>
+          <h2>Experience</h2>
+        </header>
+        <ol class="jobs">
+          <li class="job">
+            <p class="job-when"><time datetime="2025-10">Oct 2025</time> to now</p>
+            <div>
+              <h3>WordPress Developer, <span>Techelix</span></h3>
+              <p>I build and customise client websites in WordPress and Elementor, and set up and run WooCommerce stores. I also fix bugs, speed up slow pages and help with deployments on live client projects.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job-when"><time datetime="2024-01">Jan 2024</time> to <time datetime="2025-02">Feb 2025</time></p>
+            <div>
+              <h3>Freelance Web Developer, <span>Independent</span></h3>
+              <p>I turned Figma and reference designs into responsive WordPress sites. I customised themes, set up WooCommerce stores with payments, improved speed and SEO, and handled client revisions.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job-when"><time datetime="2024-03">Mar 2024</time> to <time datetime="2024-05">May 2024</time></p>
+            <div>
+              <h3>Web Development Intern, <span>SED PVT</span></h3>
+              <p>I built static pages in HTML, CSS and JavaScript, updated site content, made small UI improvements, and helped with development and testing tasks.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="edu">
+          <h3>Education</h3>
+          <p><strong>Intermediate (Science)</strong>, Government Degree Boys College, KMC Road, Karachi</p>
+          <p><strong>Matriculation (Science)</strong>, Karachi Board</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact dark" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="cmd"><span class="prompt">~$</span> ./contact.sh</p>
+          <h2>Have something that needs building?</h2>
+          <p class="lede">Send a short brief, a repo or a link to the site. I'll reply within a day with questions, a timeline and a price.</p>
+          <a class="big-mail" href="mailto:ahmedmalik2644475@gmail.com">ahmedmalik2644475@gmail.com</a>
+          <ul class="contact-list">
+            <li><span>Phone / WhatsApp</span><a href="tel:+923102644475">+92 310 2644475</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ahmed-naveed-dev/" target="_blank" rel="noopener">ahmed-naveed-dev</a></li>
+            <li><span>GitHub</span><a href="https://github.com/ahmedmalik2644475-a" target="_blank" rel="noopener">ahmedmalik2644475-a</a></li>
+            <li><span>Location</span><span>Karachi, Pakistan (UTC+5)</span></li>
+          </ul>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required />
+            <p class="err" id="e-name" hidden>Please enter your name.</p>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required />
+            <p class="err" id="e-email" hidden>Please enter a valid email address.</p>
+          </div>
+          <div class="field">
+            <label for="f-type">What do you need?</label>
+            <select id="f-type" name="type">
+              <option>Website or web app</option>
+              <option>WooCommerce store</option>
+              <option>Bug fix or speed-up on an existing site</option>
+              <option>Backend or API work</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-msg">Project details</label>
+            <textarea id="f-msg" name="message" rows="5" required></textarea>
+            <p class="hint">Links to the repo, the site or the design, plus your deadline, help most.</p>
+            <p class="err" id="e-msg" hidden>Please add a few words about the project.</p>
+          </div>
+          <button class="btn btn-solid btn-lg" type="submit">Send via email</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer dark">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Ahmed Naveed</p>
+      <p>Hand-coded in HTML, CSS and JavaScript. No frameworks, no build step.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
